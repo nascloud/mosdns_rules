@@ -109829,8 +109829,6 @@ full:www.pxcc.com
 05sun.com
 100offer.com
 123278.com
-123juzi.com
-123juzi.net
 1958xy.com
 1nongjing.com
 1ting.com
@@ -109871,6 +109869,7 @@ full:www.pxcc.com
 900cha.com
 917.com
 95015.com
+95ykf.com
 99166.com
 999d.com
 9ht.com
@@ -109938,9 +109937,11 @@ cf-ns.site
 cftest7.com
 cftest8.com
 chaindd.com
+chatterflycdn.com
 chaz.fun
 chazhengla.com
 chinacow.com
+chinahpsy.com
 chinapp.net
 chinazns.com
 chongbuluo.com
@@ -110194,6 +110195,7 @@ media.paperclipclub.net
 meika360.com
 meishichina.com
 meishitx.com
+meizgd.com
 meloong.com
 mfcteda.com
 mfuns.net
@@ -110242,6 +110244,8 @@ qc188.com
 qd8.com
 qiangbus.com
 qianwenai.com
+qifu.com
+qifu.tech
 qingtingai.net
 qmai.com
 qpmcn.com
@@ -110300,6 +110304,7 @@ sqqnh.org
 st.dl.pinyuncloud.com
 starbaby.com
 steam302.xyz
+stzy.com
 sunrtb.com
 suufun.com
 sxyygh.com
@@ -110354,6 +110359,7 @@ vanclimg.com
 vcgapi.com
 veryhuo.com
 viayoo.com
+vidda.tv
 vpsvs.com
 vrzwk.net
 vtdd.vip
