@@ -108102,6 +108102,10 @@ alittle-tea.com
 alitui.weibo.com
 allawnofs.com
 allday.work
+allsaints.group
+allsaints.site
+allsaints.tv
+allsaintsm.com
 alog.umeng.com
 alog.umengcloud.com
 alogs.umeng.com
@@ -108130,6 +108134,9 @@ ar.umeng.com
 ark.letv.com
 arknights.com
 asfiovnxocqpcry.com.cn
+asofme.com
+asofone.com
+asofone.xyz
 aspect-upush.umeng.com
 assp.sohu.com
 atanx.alicdn.com
@@ -108147,6 +108154,7 @@ b3log.org
 badjs.weixinbridge.com
 baichuan-sdk.alicdn.com
 baidubcr.com
+baiduyijian.com
 baifen.music.baidu.com
 bamenzhushou.com
 banxiaoer.com
@@ -108208,6 +108216,7 @@ cb.baidu.com
 cbjs.baidu.com
 ccs.umeng.com
 cd120.info
+cddyjy.com
 cdnhwc7.com
 cdnhwcead111.com
 cdnhwcick110.com
@@ -108221,6 +108230,7 @@ cftest5.cn
 cftest6.cn
 cftest7.com
 cftest8.com
+cgsan.com
 chaindd.com
 chaspark.com
 chatdrama.net
@@ -108290,6 +108300,7 @@ ctripteam.com
 ctsbw.com
 cupid.iqiyi.com
 cxbiji.com
+cysuo.com
 da.hunantv.com
 da.mgtv.com
 dadajiasu.com
@@ -108345,6 +108356,7 @@ dockone.io
 doh.iqiyi.com
 doh.ptqy.gitv.tv
 dotserver.douyucdn.cn
+doubao.link
 doubaoapps.com
 drmcmm.baidu.com
 du8.ltd
@@ -108624,6 +108636,7 @@ kaifubiao.com
 kakaxing.com
 kameng98.com
 kanbox.com
+kdgalaxy.com
 keboyunxiao.com
 kiyuu.club
 kkzj.com
@@ -108854,6 +108867,7 @@ qc188.com
 qd8.com
 qiangbus.com
 qianwenai.com
+qianwenaiapi.com
 qifu.com
 qifu.tech
 qingtingai.net
@@ -108987,6 +109001,7 @@ tcss.qq.com
 tdnsv15.com
 tdnsv15.net
 tdsdk.cpatrk.net
+tencentcloudmaas.com
 tencentmiying.com
 tenpayglobal.com
 testads.api.my7v.com
